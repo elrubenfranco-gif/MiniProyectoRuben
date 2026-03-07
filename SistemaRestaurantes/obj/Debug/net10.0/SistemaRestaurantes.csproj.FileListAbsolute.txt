@@ -1,0 +1,15 @@
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/bin/Debug/net10.0/SistemaRestaurantes
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/bin/Debug/net10.0/SistemaRestaurantes.deps.json
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/bin/Debug/net10.0/SistemaRestaurantes.runtimeconfig.json
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/bin/Debug/net10.0/SistemaRestaurantes.dll
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/bin/Debug/net10.0/SistemaRestaurantes.pdb
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.AssemblyInfoInputs.cache
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.AssemblyInfo.cs
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.csproj.CoreCompileInputs.cache
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.sourcelink.json
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.dll
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/refint/SistemaRestaurantes.dll
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.pdb
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/SistemaRestaurantes.genruntimeconfig.cache
+/workspaces/MiniProyectoRuben/SistemaRestaurantes/obj/Debug/net10.0/ref/SistemaRestaurantes.dll
